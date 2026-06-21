@@ -1,0 +1,422 @@
+[
+  {
+    "ID": 1,
+    "CauHoi": "Hoạt động bảo vệ quyền sở hữu không chỉ hướng đến việc lấy lại tài sản sau khi bị xâm phạm mà còn có thể nhằm ngăn chặn hành vi xâm phạm đang xảy ra.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 164 Bộ luật Dân sự 2015 cho phép chủ sở hữu và chủ thể có quyền khác đối với tài sản tự bảo vệ, ngăn chặn hành vi xâm phạm, đồng thời yêu cầu cơ quan có thẩm quyền buộc người vi phạm trả lại tài sản, chấm dứt cản trở hoặc bồi thường. Vì vậy, bảo vệ quyền có cả chức năng phòng ngừa, chấm dứt vi phạm và khắc phục hậu quả. Không phải mọi biện pháp đều chỉ được áp dụng sau khi tài sản đã bị mất hoặc thiệt hại đã hoàn thành."
+  },
+  {
+    "ID": 2,
+    "CauHoi": "Chỉ chủ sở hữu mới được áp dụng các biện pháp bảo vệ tài sản; người có quyền hưởng dụng hoặc quyền bề mặt phải nhờ chủ sở hữu đứng ra yêu cầu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 và khoản 2 Điều 164 Bộ luật Dân sự 2015 trao quyền bảo vệ cho cả chủ sở hữu và chủ thể có quyền khác đối với tài sản. Người có quyền hưởng dụng, quyền bề mặt hoặc quyền đối với bất động sản liền kề có thể trực tiếp tự bảo vệ hợp pháp, yêu cầu trả lại tài sản trong phạm vi quyền, yêu cầu chấm dứt cản trở và yêu cầu bồi thường. Họ không phải phụ thuộc hoàn toàn vào ý chí của chủ sở hữu khi chính quyền hợp pháp của mình đang bị xâm phạm."
+  },
+  {
+    "ID": 3,
+    "CauHoi": "Việc bảo vệ quyền sở hữu có thể được thực hiện bằng cơ chế dân sự, hành chính hoặc hình sự tùy tính chất và mức độ của hành vi xâm phạm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tài liệu Vấn đề 10 xác định bảo vệ quyền sở hữu, quyền khác đối với tài sản có thể được thực hiện thông qua nhiều ngành luật. Một hành vi chiếm giữ trái phép có thể làm phát sinh yêu cầu dân sự về trả tài sản, đồng thời bị xử phạt hành chính hoặc truy cứu trách nhiệm hình sự nếu đủ yếu tố. Các cơ chế này có mục đích và điều kiện khác nhau, nên việc áp dụng một cơ chế không mặc nhiên loại trừ cơ chế khác khi pháp luật cho phép."
+  },
+  {
+    "ID": 4,
+    "CauHoi": "Tòa án phải tự động giải quyết việc trả lại tài sản ngay khi biết có dấu hiệu xâm phạm, kể cả khi người có quyền không đưa ra yêu cầu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Các phương thức kiện dân sự về bảo vệ quyền tài sản được thực hiện theo yêu cầu của người có quyền và theo nguyên tắc quyền tự định đoạt trong tố tụng dân sự. Điều 164 quy định chủ sở hữu hoặc chủ thể có quyền khác có quyền yêu cầu Tòa án, chứ không biến mọi thông tin về tranh chấp thành nghĩa vụ Tòa án tự khởi xướng vụ án. Người yêu cầu phải xác định yêu cầu bảo vệ, cung cấp chứng cứ và thực hiện thủ tục tố tụng theo quy định."
+  },
+  {
+    "ID": 5,
+    "CauHoi": "Biện pháp tự bảo vệ phải tương xứng với tính chất, mức độ xâm phạm và không được vi phạm quy định pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 164 Bộ luật Dân sự 2015 chỉ cho phép tự bảo vệ bằng biện pháp không trái pháp luật. Tài liệu còn nhấn mạnh sự phù hợp giữa biện pháp với tính chất và mức độ xâm phạm. Chủ sở hữu có thể khóa tài sản, yêu cầu người vi phạm dừng lại hoặc áp dụng biện pháp kỹ thuật hợp pháp, nhưng không được lợi dụng quyền tự bảo vệ để gây thương tích, hủy hoại tài sản của người khác hoặc thực hiện hành vi bị cấm."
+  },
+  {
+    "ID": 6,
+    "CauHoi": "Chủ sở hữu được phép dùng mọi mức độ vũ lực để lấy lại tài sản vì quyền sở hữu của họ đã bị xâm phạm trước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quyền sở hữu bị xâm phạm không làm phát sinh quyền sử dụng vũ lực không giới hạn. Điều 164 chỉ bảo vệ những biện pháp tự vệ không trái pháp luật, còn các quy định về phòng vệ chính đáng, tình thế cấp thiết và trách nhiệm bồi thường vẫn phải được tôn trọng. Nếu chủ sở hữu gây thiệt hại vượt quá mức cần thiết hoặc xâm phạm sức khỏe, tính mạng, tài sản của người khác, họ có thể phải chịu trách nhiệm độc lập với hành vi vi phạm ban đầu."
+  },
+  {
+    "ID": 7,
+    "CauHoi": "Người có quyền tài sản không bắt buộc phải tự thương lượng hoặc tự bảo vệ trước rồi mới được khởi kiện yêu cầu Tòa án bảo vệ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Bộ luật Dân sự 2015 không đặt ra một thứ tự bắt buộc rằng chủ thể phải tự bảo vệ thất bại rồi mới được yêu cầu Tòa án. Khi có căn cứ cho rằng quyền sở hữu hoặc quyền khác đối với tài sản bị xâm phạm, người có quyền có thể lựa chọn biện pháp phù hợp, trừ khi luật chuyên ngành quy định một thủ tục tiền tố tụng cụ thể. Do đó, tự bảo vệ là một quyền lựa chọn chứ không phải điều kiện chung bắt buộc trước mọi vụ kiện dân sự."
+  },
+  {
+    "ID": 8,
+    "CauHoi": "Việc lựa chọn một phương thức bảo vệ quyền tài sản luôn làm mất quyền sử dụng các phương thức khác đối với cùng hành vi xâm phạm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Các phương thức bảo vệ có thể được áp dụng đồng thời hoặc kế tiếp nếu mỗi yêu cầu có căn cứ. Chẳng hạn, chủ sở hữu có thể yêu cầu trả lại tài sản, yêu cầu tháo dỡ vật cản và yêu cầu bồi thường phần giá trị bị giảm sút. Điều 164 liệt kê các quyền yêu cầu này mà không quy định chúng loại trừ nhau. Tuy nhiên, người bị thiệt hại không được nhận bồi thường trùng lặp cho cùng một tổn thất hoặc lạm dụng quyền để yêu cầu vượt quá thiệt hại thực tế."
+  },
+  {
+    "ID": 9,
+    "CauHoi": "Bảo vệ quyền sở hữu chỉ phát sinh khi tài sản đã bị chiếm giữ; hành vi gây khó khăn cho việc sử dụng tài sản nhưng không chiếm tài sản không thuộc phạm vi bảo vệ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 169 Bộ luật Dân sự 2015 điều chỉnh trường hợp chủ thể vẫn nắm giữ tài sản nhưng bị người khác cản trở trái pháp luật trong việc thực hiện quyền. Ví dụ, đặt vật cản lối vào, che chắn trái phép hoặc ngắt đường cấp nước có thể không làm chuyển sự chiếm hữu nhưng vẫn xâm phạm khả năng sử dụng, khai thác. Người có quyền được yêu cầu chấm dứt hành vi mà không cần chờ đến khi tài sản bị chiếm đoạt."
+  },
+  {
+    "ID": 10,
+    "CauHoi": "Mục đích khôi phục tình trạng pháp lý của tài sản và mục đích bù đắp thiệt hại có thể được thực hiện bằng những yêu cầu dân sự khác nhau.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Kiện đòi lại tài sản hướng đến khôi phục việc nắm giữ tài sản cho người có quyền; yêu cầu chấm dứt cản trở hướng đến bảo đảm quyền được thực hiện bình thường; còn yêu cầu bồi thường nhằm bù đắp tổn thất đã phát sinh. Ba phương thức có điều kiện và hậu quả khác nhau dù cùng bảo vệ một quan hệ tài sản. Việc phân biệt giúp người có quyền lựa chọn đúng yêu cầu và chứng minh đúng các yếu tố cần thiết."
+  },
+  {
+    "ID": 11,
+    "CauHoi": "Điều 166 Bộ luật Dân sự 2015 cho phép đòi tài sản không chỉ từ người đang chiếm hữu mà còn từ người sử dụng hoặc người được lợi về tài sản không có căn cứ pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 166 sử dụng ba nhóm chủ thể bị yêu cầu: người chiếm hữu, người sử dụng tài sản và người được lợi về tài sản không có căn cứ pháp luật. Vì vậy, phạm vi yêu cầu không chỉ giới hạn ở người trực tiếp cất giữ vật. Một người đang khai thác trái phép tài sản hoặc đang hưởng lợi ích không có căn cứ cũng có thể phải hoàn trả. Người khởi kiện phải chứng minh quyền của mình và việc bị đơn không có căn cứ pháp luật để tiếp tục nắm giữ, sử dụng hoặc hưởng lợi."
+  },
+  {
+    "ID": 12,
+    "CauHoi": "Người có quyền hưởng dụng đang bị người khác chiếm giữ trái phép tài sản hưởng dụng có thể trực tiếp yêu cầu hoàn trả tài sản để tiếp tục thực hiện quyền của mình.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 166 trao quyền đòi lại tài sản cho cả chủ sở hữu và chủ thể có quyền khác đối với tài sản. Người hưởng dụng có quyền khai thác công dụng, hưởng hoa lợi, lợi tức trong thời hạn quyền tồn tại; việc người khác chiếm giữ làm họ không thể thực hiện quyền. Vì vậy, họ có thể yêu cầu hoàn trả trong phạm vi quyền hưởng dụng mà không nhất thiết phải chờ chủ sở hữu đứng tên khởi kiện."
+  },
+  {
+    "ID": 13,
+    "CauHoi": "Chủ sở hữu được đòi lại tài sản từ bên thuê đang sử dụng đúng thời hạn và đúng nội dung hợp đồng chỉ vì quyền sở hữu có phạm vi rộng hơn quyền thuê.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Bên thuê nhận quyền chiếm hữu, sử dụng thông qua giao dịch phù hợp pháp luật nên là người chiếm hữu có căn cứ pháp luật theo Điều 165. Điều 166 chỉ cho phép đòi từ người chiếm hữu, sử dụng hoặc được lợi không có căn cứ; khoản 2 còn cấm chủ sở hữu đòi từ chủ thể đang có quyền khác hợp pháp. Chủ sở hữu chỉ có thể lấy lại trước thời hạn nếu có căn cứ chấm dứt hợp đồng, vi phạm nghĩa vụ hoặc quy định pháp luật cho phép."
+  },
+  {
+    "ID": 14,
+    "CauHoi": "Người được chủ sở hữu ủy quyền quản lý tài sản trong phạm vi ủy quyền không phải là đối tượng bị kiện đòi tài sản theo Điều 166 chỉ vì họ không phải chủ sở hữu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 1 Điều 165 xác định người được chủ sở hữu ủy quyền quản lý là người chiếm hữu có căn cứ pháp luật. Tư cách không phải chủ sở hữu không đồng nghĩa chiếm hữu trái pháp luật. Trong thời hạn và phạm vi ủy quyền, chủ sở hữu phải tôn trọng căn cứ quản lý đã thiết lập. Khi ủy quyền chấm dứt hoặc người quản lý vượt quá căn cứ và không hoàn trả, việc tiếp tục chiếm giữ mới có thể trở thành không có căn cứ để áp dụng yêu cầu phù hợp."
+  },
+  {
+    "ID": 15,
+    "CauHoi": "Để yêu cầu trả lại chính tài sản theo Điều 166, tài sản phải còn tồn tại và có khả năng xác định là tài sản thuộc quyền của người yêu cầu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Mục đích của kiện đòi tài sản là lấy lại chính đối tượng đang bị người khác nắm giữ hoặc sử dụng không có căn cứ. Do đó, tài sản cần còn tồn tại, xác định được và đang thuộc sự kiểm soát của một chủ thể có thể bị yêu cầu. Nếu tài sản đã bị tiêu hủy hoặc không thể xác định, yêu cầu giao trả chính vật không thể thực hiện; người có quyền phải chuyển sang yêu cầu hoàn trả giá trị, bồi thường hoặc biện pháp khác tùy căn cứ."
+  },
+  {
+    "ID": 16,
+    "CauHoi": "Khi tài sản đặc định đã bị người chiếm hữu làm mất hoàn toàn, chủ sở hữu vẫn chỉ được yêu cầu giao đúng vật đó và không được yêu cầu thanh toán giá trị.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 580 Bộ luật Dân sự 2015 yêu cầu hoàn trả đúng vật đặc định nếu vật còn; khi vật đã mất hoặc hư hỏng thì phải đền bù bằng tiền, trừ khi có thỏa thuận khác. Vì vậy, việc tài sản không còn làm thay đổi phương thức khắc phục từ hoàn trả hiện vật sang thanh toán giá trị và có thể kèm bồi thường thiệt hại. Chủ sở hữu không bị mất quyền bảo vệ chỉ vì không thể nhận lại đúng vật ban đầu."
+  },
+  {
+    "ID": 17,
+    "CauHoi": "Người khởi kiện đòi lại tài sản phải chứng minh mình là chủ sở hữu hoặc là chủ thể có quyền khác cho phép yêu cầu hoàn trả đối với tài sản tranh chấp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 166 chỉ trao quyền yêu cầu cho chủ sở hữu và chủ thể có quyền khác đối với tài sản. Vì vậy, người khởi kiện phải đưa ra căn cứ về nguồn gốc quyền như hợp đồng, giấy tờ đăng ký, thừa kế, quyết định có thẩm quyền hoặc chứng cứ khác. Ngoài ra, họ còn phải chứng minh tài sản đang do bị đơn chiếm hữu, sử dụng hoặc hưởng lợi không có căn cứ. Việc chỉ khẳng định bằng lời rằng tài sản là của mình chưa đủ để buộc người đang giữ phải hoàn trả."
+  },
+  {
+    "ID": 18,
+    "CauHoi": "Người đang trực tiếp giữ tài sản nhưng giữ theo yêu cầu hợp pháp của một cơ quan có thẩm quyền luôn bị coi là người chiếm hữu không có căn cứ pháp luật.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc chiếm hữu có căn cứ pháp luật có thể phát sinh từ các trường hợp khác do pháp luật quy định theo điểm e khoản 1 Điều 165. Tài sản bị tạm giữ, kê biên hoặc được giao bảo quản theo quyết định có thẩm quyền có thể đang được nắm giữ trên căn cứ luật định. Khi đó, chủ sở hữu không thể chỉ dựa vào quyền sở hữu để kiện người giữ như một người chiếm hữu trái pháp luật; phải khiếu nại, yêu cầu hoặc khởi kiện theo đúng cơ chế đối với quyết định và thủ tục liên quan."
+  },
+  {
+    "ID": 19,
+    "CauHoi": "Không xác định được ai đang nắm giữ tài sản bị lấy cắp thì người mất tài sản chưa thể thực hiện hiệu quả yêu cầu giao trả chính tài sản đối với một bị đơn cụ thể.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Kiện đòi tài sản đòi hỏi xác định người đang chiếm hữu, sử dụng hoặc được lợi không có căn cứ để Tòa án có thể buộc họ hoàn trả. Nếu chủ sở hữu chỉ biết tài sản bị lấy cắp nhưng không biết tài sản ở đâu và ai đang giữ, chưa có chủ thể cụ thể để thực hiện nghĩa vụ giao trả trong vụ kiện dân sự. Chủ sở hữu vẫn có thể trình báo, tìm kiếm, yêu cầu điều tra hoặc áp dụng biện pháp khác; khi xác định được người giữ thì mới có cơ sở thực hiện yêu cầu phù hợp."
+  },
+  {
+    "ID": 20,
+    "CauHoi": "Người nhặt được tài sản và đã thực hiện đúng nghĩa vụ thông báo, giao nộp theo luật là người chiếm hữu không có căn cứ pháp luật cho đến khi hết thời hạn tìm chủ sở hữu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điểm d khoản 1 Điều 165 ghi nhận người phát hiện và giữ tài sản đánh rơi, bỏ quên phù hợp điều kiện của Bộ luật Dân sự là người chiếm hữu có căn cứ pháp luật. Việc thông báo hoặc giao nộp làm cho quá trình giữ tài sản có cơ sở luật định, dù quyền sở hữu chưa chuyển sang người nhặt. Chủ sở hữu khi xuất hiện vẫn có quyền nhận lại theo quy định về tài sản đánh rơi, nhưng không thể mặc nhiên coi người đã tuân thủ nghĩa vụ là người chiếm giữ trái pháp luật."
+  },
+  {
+    "ID": 21,
+    "CauHoi": "Chủ sở hữu có quyền đòi lại một chiếc máy ảnh không phải đăng ký từ người nhận tặng cho ngay tình, nếu người tặng không có quyền định đoạt chiếc máy ảnh.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 167 Bộ luật Dân sự 2015 cho phép chủ sở hữu đòi động sản không phải đăng ký từ người chiếm hữu ngay tình khi người này nhận tài sản thông qua hợp đồng không có đền bù với người không có quyền định đoạt. Tặng cho là hợp đồng không có đền bù, nên lợi ích của chủ sở hữu được ưu tiên hơn người nhận miễn phí. Người nhận có thể yêu cầu người đã tặng giải quyết trách nhiệm nếu có căn cứ, nhưng phải hoàn trả tài sản cho chủ sở hữu."
+  },
+  {
+    "ID": 22,
+    "CauHoi": "Nếu chủ sở hữu tự nguyện cho người khác mượn một chiếc xe đạp, người mượn bán xe cho người mua ngay tình theo hợp đồng có đền bù thì chủ sở hữu về nguyên tắc không đòi lại xe từ người mua theo Điều 167.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Xe đạp là động sản không phải đăng ký; người mua ngay tình nhận xe bằng hợp đồng mua bán có đền bù. Chiếc xe rời khỏi sự chiếm hữu trực tiếp của chủ sở hữu thông qua hợp đồng mượn, tức nằm trong ý chí ban đầu của chủ sở hữu. Điều 167 chỉ cho đòi từ người nhận có đền bù khi tài sản bị mất, lấy cắp hoặc bị chiếm hữu ngoài ý chí. Trong trường hợp này, chủ sở hữu thường phải yêu cầu người mượn bồi thường hoặc hoàn trả giá trị."
+  },
+  {
+    "ID": 23,
+    "CauHoi": "Người mua ngay tình một chiếc đồng hồ do kẻ trộm bán vẫn phải trả lại đồng hồ cho chủ sở hữu, dù việc mua bán là hợp đồng có đền bù.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đồng hồ thông thường là động sản không phải đăng ký. Mặc dù người mua ngay tình và trả tiền, tài sản đã rời khỏi chủ sở hữu ngoài ý chí do bị trộm cắp. Theo vế thứ hai Điều 167, chủ sở hữu có quyền đòi lại trong trường hợp động sản bị lấy cắp, bị mất hoặc bị chiếm hữu ngoài ý chí. Người mua ngay tình sau khi trả lại có thể yêu cầu người bán không có quyền định đoạt bồi thường thiệt hại theo quy định phù hợp."
+  },
+  {
+    "ID": 24,
+    "CauHoi": "Khi động sản không phải đăng ký bị mất rồi được người khác nhận tặng cho ngay tình từ người nhặt được, chủ sở hữu không được đòi lại vì người nhận không biết nguồn gốc tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người nhận tặng cho ngay tình có được tài sản thông qua hợp đồng không có đền bù với người không có quyền định đoạt, nên trường hợp này thuộc phần đầu Điều 167. Chủ sở hữu được đòi lại mà không cần phân tích tài sản rời khỏi mình trong hay ngoài ý chí. Tính ngay tình bảo vệ người nhận khỏi một số hậu quả có lỗi, nhưng không làm họ được ưu tiên hơn chủ sở hữu khi họ không bỏ ra một lợi ích đối ứng để nhận tài sản."
+  },
+  {
+    "ID": 25,
+    "CauHoi": "Đối với động sản không phải đăng ký, việc người chiếm hữu ngay tình đã trả giá đúng thị trường không tự loại trừ quyền đòi lại của chủ sở hữu nếu tài sản bị lấy cắp.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 167 quan tâm đến tính có đền bù của hợp đồng và hoàn cảnh tài sản rời khỏi chủ sở hữu, chứ không đặt điều kiện giá mua phải thấp hay đúng thị trường. Dù người mua trả đủ giá và hoàn toàn ngay tình, chủ sở hữu vẫn được đòi lại nếu động sản bị lấy cắp, bị mất hoặc bị chiếm hữu ngoài ý chí. Giá thị trường có thể là chứng cứ đánh giá sự ngay tình, nhưng không xóa căn cứ đòi lại khi sự ngay tình đã được thừa nhận."
+  },
+  {
+    "ID": 26,
+    "CauHoi": "Người nhận một chiếc máy tính xách tay miễn phí từ người không có quyền định đoạt được bảo vệ mạnh hơn người mua có trả tiền vì họ không phải chịu thiệt hại tài chính.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 167 áp dụng theo hướng ngược lại: người nhận qua hợp đồng không có đền bù phải trả lại động sản không phải đăng ký cho chủ sở hữu, dù ngay tình. Người mua có đền bù được bảo vệ hơn khi tài sản đã rời khỏi chủ sở hữu trong ý chí của họ. Lý do là người nhận miễn phí không hy sinh lợi ích đối ứng, nên khi xung đột với chủ sở hữu, pháp luật ưu tiên khôi phục quyền của người bị mất tài sản."
+  },
+  {
+    "ID": 27,
+    "CauHoi": "Người biết rõ bên bán không phải chủ sở hữu không được hưởng cơ chế bảo vệ dành cho người chiếm hữu ngay tình tại Điều 167.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 167 chỉ đặt ngoại lệ đối với người chiếm hữu ngay tình. Theo Điều 181, người biết hoặc phải biết mình không có quyền đối với tài sản là người chiếm hữu không ngay tình. Nếu người mua biết rõ bên bán không có quyền định đoạt mà vẫn mua, họ không thể viện hợp đồng có đền bù hoặc việc tài sản rời khỏi chủ sở hữu trong ý chí để chống lại yêu cầu hoàn trả. Họ còn phải hoàn trả hoa lợi, lợi tức và có thể bồi thường theo quy định liên quan."
+  },
+  {
+    "ID": 28,
+    "CauHoi": "Giá mua thấp hơn giá thị trường luôn đủ để kết luận người mua là người chiếm hữu không ngay tình.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giá thấp bất thường là một tình tiết quan trọng nhưng không phải tiêu chí duy nhất và tự động. Việc xác định ngay tình phụ thuộc toàn bộ hoàn cảnh: đặc điểm tài sản, giấy tờ, nơi giao dịch, lời giải thích của người bán, quan hệ giữa các bên và mức độ kiểm tra hợp lý. Có trường hợp bán rẻ vì tài sản cũ hoặc cần tiền gấp mà người mua vẫn có căn cứ tin vào quyền định đoạt. Ngược lại, giá thấp kết hợp thiếu giấy tờ và dấu hiệu đáng ngờ có thể chứng minh người mua phải biết."
+  },
+  {
+    "ID": 29,
+    "CauHoi": "Quy tắc tại Điều 167 được áp dụng trực tiếp cho cả ô tô và xe máy vì đây đều là động sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 167 chỉ điều chỉnh động sản không phải đăng ký quyền sở hữu. Ô tô, xe máy thuộc nhóm động sản có chế độ đăng ký, nên việc đòi lại từ người chiếm hữu ngay tình phải xem Điều 168 kết hợp khoản 2 Điều 133. Việc đều có thể di chuyển không làm các tài sản chịu cùng một quy tắc. Phân loại theo nghĩa vụ đăng ký là yếu tố quyết định trong lựa chọn điều luật bảo vệ người thứ ba ngay tình."
+  },
+  {
+    "ID": 30,
+    "CauHoi": "Một chiếc điện thoại thông thường được chuyển cho người mua ngay tình theo hợp đồng có đền bù phải được xem xét theo Điều 167 chứ không phải chỉ theo quy tắc dành cho tài sản bắt buộc đăng ký.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điện thoại thông thường là động sản không phải đăng ký quyền sở hữu. Vì vậy, khi người không có quyền định đoạt chuyển điện thoại cho người mua ngay tình, cần xác định hợp đồng có đền bù hay không và tài sản rời khỏi chủ sở hữu trong hay ngoài ý chí theo Điều 167. Không thể chỉ vì điện thoại có số seri hoặc có thể đăng ký tài khoản sử dụng mà coi đó là tài sản phải đăng ký quyền sở hữu tại cơ quan nhà nước."
+  },
+  {
+    "ID": 31,
+    "CauHoi": "Cụm từ tài sản bị chiếm hữu ngoài ý chí của chủ sở hữu tại Điều 167 chỉ bao gồm trường hợp trộm cắp, không bao gồm tài sản bị đánh rơi hoặc thất lạc.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 167 nêu rõ ba nhóm: bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu. Tài sản đánh rơi, thất lạc là trường hợp điển hình của việc rời khỏi sự kiểm soát trái với mong muốn. Danh sách không giới hạn ở trộm cắp mà còn có thể bao gồm hành vi chiếm giữ trái phép sau một sự kiện khác. Điều quan trọng là chủ sở hữu không chủ động giao tài sản ra khỏi sự chiếm hữu của mình."
+  },
+  {
+    "ID": 32,
+    "CauHoi": "Nếu chủ sở hữu giao chiếc xe đạp cho cửa hàng sửa chữa rồi cửa hàng bán trái phép cho người mua ngay tình, chiếc xe vẫn được xem là đã rời khỏi chủ sở hữu trong ý chí ban đầu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Chủ sở hữu đã tự nguyện giao xe cho cửa hàng thông qua quan hệ sửa chữa, nên việc xe rời khỏi sự chiếm hữu trực tiếp ban đầu nằm trong ý chí của họ, dù hành vi bán sau đó hoàn toàn trái phép. Nếu người mua ngay tình nhận xe bằng hợp đồng có đền bù, Điều 167 có thể bảo vệ người mua và chủ sở hữu yêu cầu cửa hàng chịu trách nhiệm. Nếu người mua nhận không có đền bù hoặc không ngay tình thì kết quả sẽ khác."
+  },
+  {
+    "ID": 33,
+    "CauHoi": "Việc chủ sở hữu đồng ý cho người khác giữ tài sản đồng nghĩa với việc chủ sở hữu đã đồng ý cho người đó bán tài sản cho người thứ ba.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ý chí giao tài sản để giữ, mượn hoặc sửa chữa không phải là ý chí chuyển quyền định đoạt. Người nhận giữ vẫn không có quyền bán nếu không được ủy quyền hoặc pháp luật cho phép. Tuy nhiên, khi áp dụng Điều 167 với người mua ngay tình, pháp luật phân biệt tài sản rời khỏi sự chiếm hữu ban đầu trong ý chí với quyền bán của người trung gian. Vì vậy, giao giữ không hợp pháp hóa việc bán, nhưng có thể ảnh hưởng quyền đòi lại từ người mua có đền bù."
+  },
+  {
+    "ID": 34,
+    "CauHoi": "Người mua ngay tình nhận động sản không phải đăng ký từ người mượn tài sản có thể được giữ tài sản, nhưng người mượn vẫn phải chịu trách nhiệm với chủ sở hữu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khi điều kiện của Điều 167 làm chủ sở hữu không đòi được động sản từ người mua có đền bù ngay tình, hành vi bán của người mượn vẫn là hành vi không có quyền định đoạt và vi phạm nghĩa vụ hoàn trả. Chủ sở hữu có thể yêu cầu người mượn hoàn trả giá trị tài sản, bồi thường thiệt hại và chịu hậu quả pháp lý khác nếu đủ căn cứ. Bảo vệ người thứ ba ngay tình không có nghĩa miễn trách nhiệm cho người đã chuyển giao trái phép."
+  },
+  {
+    "ID": 35,
+    "CauHoi": "Một hợp đồng được gọi là có đền bù chỉ khi giá mua bằng đúng giá trị thị trường của tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hợp đồng có đền bù là hợp đồng trong đó mỗi bên nhận lợi ích và phải thực hiện một nghĩa vụ tài sản đối ứng, chẳng hạn mua bán hoặc trao đổi. Giá thấp hơn thị trường không tự làm hợp đồng trở thành không có đền bù, dù có thể là dấu hiệu đánh giá ngay tình hoặc giao dịch giả tạo. Khi áp dụng Điều 167, cần phân biệt có hay không có lợi ích đối ứng, sau đó mới xem nguồn gốc tài sản và trạng thái nhận thức của người chiếm hữu."
+  },
+  {
+    "ID": 36,
+    "CauHoi": "Nếu người mua động sản không phải đăng ký đã được xác lập quyền sở hữu theo thời hiệu tại Điều 236 thì chủ sở hữu cũ vẫn có thể đòi lại tài sản theo Điều 167.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khi người chiếm hữu đáp ứng đầy đủ điều kiện ngay tình, liên tục, công khai và đủ mười năm đối với động sản theo Điều 236, quyền sở hữu của họ được xác lập và quyền của chủ cũ chấm dứt theo Điều 240. Khi đó, người đang giữ không còn là người chiếm hữu không có căn cứ pháp luật để áp dụng Điều 166 hoặc Điều 167. Chủ sở hữu cũ phải phản đối, bảo vệ quyền trước khi thời hiệu hoàn thành hoặc chứng minh một điều kiện của Điều 236 không tồn tại."
+  },
+  {
+    "ID": 37,
+    "CauHoi": "Điều 167 bảo vệ mọi người mua động sản có trả tiền, kể cả khi người mua phải biết bên bán không có quyền định đoạt.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hợp đồng có đền bù chỉ là một điều kiện trong cơ chế bảo vệ; người nhận còn phải ngay tình. Người phải biết bên bán không có quyền được xác định là không ngay tình và không thuộc đối tượng của Điều 167. Chẳng hạn, mua tài sản với nguồn gốc bất thường, dấu hiệu nhận dạng bị xóa và lời giải thích không hợp lý có thể làm người mua phải biết. Trong trường hợp đó, chủ sở hữu được yêu cầu hoàn trả mà không cần áp dụng ngoại lệ dành cho người ngay tình."
+  },
+  {
+    "ID": 38,
+    "CauHoi": "Khi động sản không phải đăng ký bị trộm rồi được bán qua nhiều người, người đang giữ cuối cùng không thể viện việc đã có nhiều giao dịch trung gian để loại trừ quyền đòi lại của chủ sở hữu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Số lượng giao dịch trung gian không tự làm mất nguồn gốc tài sản bị chiếm hữu ngoài ý chí. Nếu người đang giữ cuối cùng là người chiếm hữu ngay tình qua hợp đồng có đền bù, Điều 167 vẫn cho chủ sở hữu đòi lại vì tài sản ban đầu bị lấy cắp. Nếu một giao dịch trung gian thuộc trường hợp được bảo vệ theo quy định khác hoặc quyền sở hữu đã được xác lập theo thời hiệu thì phải xem xét riêng, nhưng chuỗi chuyển giao đơn thuần không đủ chấm dứt quyền của chủ sở hữu."
+  },
+  {
+    "ID": 39,
+    "CauHoi": "Chủ sở hữu không đòi được động sản từ người mua ngay tình theo Điều 167 thì đồng thời mất mọi quyền yêu cầu đối với người đã bán trái phép tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc người mua ngay tình được giữ tài sản chỉ giải quyết xung đột giữa chủ sở hữu và người thứ ba. Người đã mượn, thuê, giữ hộ hoặc quản lý rồi bán trái phép vẫn vi phạm nghĩa vụ và có thể phải hoàn trả giá trị, bồi thường thiệt hại hoặc chịu trách nhiệm khác. Chủ sở hữu không được lấy lại chính tài sản từ người thứ ba nhưng vẫn có quyền bảo vệ lợi ích bằng yêu cầu đối với người có lỗi làm tài sản bị chuyển giao trái phép."
+  },
+  {
+    "ID": 40,
+    "CauHoi": "Khi động sản không phải đăng ký được người không có quyền định đoạt đổi lấy một tài sản khác với người nhận ngay tình, giao dịch trao đổi có thể được xem là giao dịch có đền bù.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong hợp đồng trao đổi, mỗi bên giao một tài sản và nhận một tài sản khác, nên đều có lợi ích đối ứng và đây là giao dịch có đền bù. Khi áp dụng Điều 167, người nhận ngay tình qua trao đổi được xem xét tương tự người mua trả tiền: chủ sở hữu chỉ đòi lại nếu tài sản bị lấy cắp, bị mất hoặc bị chiếm hữu ngoài ý chí. Không nên giới hạn khái niệm có đền bù ở hợp đồng mua bán bằng tiền."
+  },
+  {
+    "ID": 41,
+    "CauHoi": "Đối với động sản phải đăng ký hoặc bất động sản, nguyên tắc là chủ sở hữu được đòi lại từ người chiếm hữu ngay tình, trừ trường hợp người thứ ba được bảo vệ theo khoản 2 Điều 133.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 168 Bộ luật Dân sự 2015 đặt nguyên tắc chủ sở hữu được đòi lại động sản phải đăng ký hoặc bất động sản từ người chiếm hữu ngay tình. Ngoại lệ được dẫn chiếu đến khoản 2 Điều 133 về bảo vệ người thứ ba ngay tình trong một số giao dịch dựa vào đăng ký, đấu giá hoặc bản án, quyết định có thẩm quyền. Vì vậy, không thể chỉ nhìn vào sự ngay tình; phải kiểm tra tình trạng đăng ký và cách người thứ ba xác lập giao dịch."
+  },
+  {
+    "ID": 42,
+    "CauHoi": "Người thứ ba ngay tình mua một căn nhà dựa vào thông tin đăng ký hợp lệ có thể được bảo vệ dù giao dịch trước đó làm căn cứ đăng ký bị xác định là vô hiệu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Câu thứ nhất khoản 2 Điều 133 bảo vệ người thứ ba ngay tình khi tài sản đã được đăng ký tại cơ quan có thẩm quyền, sau đó được chuyển giao bằng giao dịch khác và người thứ ba căn cứ vào việc đăng ký để giao dịch. Giao dịch với người thứ ba không bị vô hiệu dù giao dịch trước có khiếm khuyết. Mục đích là bảo vệ độ tin cậy của hệ thống đăng ký và an toàn giao lưu; chủ sở hữu ban đầu chuyển sang yêu cầu người có lỗi bồi thường."
+  },
+  {
+    "ID": 43,
+    "CauHoi": "Chỉ cần tài sản từng được đăng ký thì mọi người mua sau đều được khoản 2 Điều 133 bảo vệ, kể cả người biết rõ việc đăng ký được tạo lập từ giao dịch vô hiệu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 133 yêu cầu người thứ ba phải ngay tình và căn cứ vào việc đăng ký để xác lập, thực hiện giao dịch. Người biết rõ người đứng tên không phải chủ sở hữu thực sự hoặc biết giao dịch trước vô hiệu không đáp ứng điều kiện ngay tình. Việc tài sản có tên trong sổ đăng ký không phải lá chắn cho hành vi thông đồng hoặc cố ý nhận tài sản trái quyền. Chủ sở hữu có thể yêu cầu hoàn trả và áp dụng các biện pháp khác khi chứng minh sự không ngay tình."
+  },
+  {
+    "ID": 44,
+    "CauHoi": "Tài sản thuộc loại bắt buộc đăng ký nhưng chưa đăng ký thì giao dịch với người thứ ba ngay tình về nguyên tắc vẫn bị vô hiệu, trừ những ngoại lệ luật định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Câu thứ hai khoản 2 Điều 133 quy định nếu tài sản phải đăng ký mà chưa được đăng ký tại cơ quan nhà nước có thẩm quyền thì giao dịch với người thứ ba bị vô hiệu. Sự ngay tình đơn thuần chưa đủ bảo vệ vì người thứ ba không thể dựa vào một trạng thái đăng ký hợp pháp. Hai ngoại lệ đáng chú ý là nhận tài sản qua bán đấu giá tại tổ chức có thẩm quyền hoặc giao dịch với người được bản án, quyết định xác định là chủ sở hữu nhưng văn bản sau đó bị hủy, sửa."
+  },
+  {
+    "ID": 45,
+    "CauHoi": "Người thứ ba ngay tình nhận tài sản phải đăng ký nhưng chưa đăng ký thông qua bán đấu giá tại tổ chức có thẩm quyền có thể được bảo vệ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 133 tạo ngoại lệ cho người thứ ba ngay tình nhận tài sản qua bán đấu giá tại tổ chức có thẩm quyền. Cơ chế đấu giá chính thức tạo mức độ tin cậy đặc biệt và người tham gia có căn cứ tin vào tính hợp pháp của việc bán. Muốn được bảo vệ phải có tổ chức có thẩm quyền, thủ tục phù hợp và trạng thái ngay tình. Việc mua trong một cuộc bán tự phát được gọi là “đấu giá” nhưng không đúng thẩm quyền không thuộc ngoại lệ này."
+  },
+  {
+    "ID": 46,
+    "CauHoi": "Người mua ngay tình giao dịch với người được bản án có hiệu lực xác định là chủ sở hữu có thể được bảo vệ nếu bản án đó sau này bị hủy hoặc sửa.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 133 bảo vệ người thứ ba ngay tình đã giao dịch với người mà theo bản án hoặc quyết định của cơ quan có thẩm quyền là chủ sở hữu, dù sau đó chủ thể này được xác định không phải chủ sở hữu vì bản án, quyết định bị hủy hoặc sửa. Người thứ ba đã dựa vào một căn cứ quyền lực nhà nước đang có hiệu lực tại thời điểm giao dịch. Chủ sở hữu thật sự không đòi lại từ họ nhưng có thể yêu cầu chủ thể có lỗi hoặc cơ quan liên quan bồi thường khi đủ căn cứ."
+  },
+  {
+    "ID": 47,
+    "CauHoi": "Người mua bất động sản biết rõ thông tin đăng ký đang bị tranh chấp nhưng vẫn giao dịch luôn được coi là ngay tình vì giấy chứng nhận vẫn chưa bị thu hồi.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Tình trạng ngay tình đòi hỏi người mua không biết và không phải biết người chuyển giao không có quyền. Việc đã được thông báo về tranh chấp, quyết định ngăn chặn hoặc dấu hiệu rõ ràng về sai lệch đăng ký có thể làm họ phải biết rủi ro. Giấy chứng nhận chưa bị thu hồi không tự động loại bỏ mọi thông tin khác. Tòa án phải đánh giá hoàn cảnh cụ thể để xác định người mua có thực sự căn cứ hợp lý vào đăng ký hay cố ý chấp nhận giao dịch trái quyền."
+  },
+  {
+    "ID": 48,
+    "CauHoi": "Khi giao dịch với người thứ ba được bảo vệ theo khoản 2 Điều 133, chủ sở hữu ban đầu không được đòi lại tài sản từ người thứ ba nhưng có thể yêu cầu người có lỗi hoàn trả chi phí hợp lý và bồi thường thiệt hại.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 133 xác định hậu quả trực tiếp của việc bảo vệ người thứ ba: chủ sở hữu không có quyền đòi lại tài sản từ người thứ ba ngay tình khi giao dịch của họ không bị vô hiệu theo khoản 2. Để cân bằng lợi ích, chủ sở hữu có quyền khởi kiện người có lỗi dẫn đến giao dịch, yêu cầu hoàn trả chi phí hợp lý và bồi thường tổn thất. Vì vậy, quyền sở hữu không được khôi phục bằng hiện vật nhưng lợi ích tài sản vẫn được bảo vệ bằng trách nhiệm của người gây ra rủi ro."
+  },
+  {
+    "ID": 49,
+    "CauHoi": "Ngoại lệ bảo vệ người thứ ba tại khoản 2 Điều 133 chỉ áp dụng cho bất động sản, không áp dụng cho động sản phải đăng ký.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 168 dẫn chiếu khoản 2 Điều 133 đối với cả động sản phải đăng ký quyền sở hữu và bất động sản. Nội dung khoản 2 sử dụng khái niệm tài sản đã đăng ký hoặc tài sản phải đăng ký, không giới hạn riêng đất đai, nhà ở. Vì vậy, một động sản có chế độ đăng ký cũng có thể thuộc phạm vi bảo vệ nếu đáp ứng điều kiện về đăng ký, sự ngay tình, căn cứ giao dịch hoặc ngoại lệ đấu giá, bản án, quyết định."
+  },
+  {
+    "ID": 50,
+    "CauHoi": "Người thứ ba không dựa vào thông tin đăng ký mà biết tài sản thuộc người khác vẫn được bảo vệ theo câu thứ nhất khoản 2 Điều 133 chỉ vì sau đó họ hoàn tất thủ tục đăng ký sang tên.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều kiện bảo vệ là người thứ ba ngay tình và căn cứ vào việc tài sản đã được đăng ký để xác lập, thực hiện giao dịch. Việc tự hoàn tất đăng ký sau một giao dịch mà người mua biết rõ là trái quyền không biến họ thành người ngay tình. Đăng ký là căn cứ công khai bảo vệ giao lưu, không phải công cụ hợp pháp hóa sự thông đồng. Chủ sở hữu có thể chứng minh người mua biết nguồn gốc trái pháp luật để yêu cầu giao dịch không được hưởng ngoại lệ."
+  },
+  {
+    "ID": 51,
+    "CauHoi": "Chủ thể đang thực hiện quyền tài sản có thể trực tiếp yêu cầu người cản trở trái pháp luật chấm dứt hành vi mà không nhất thiết phải khởi kiện ngay.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 169 Bộ luật Dân sự 2015 cho phép hai cách: người có quyền trực tiếp yêu cầu người vi phạm chấm dứt, hoặc yêu cầu Tòa án, cơ quan nhà nước có thẩm quyền khác buộc chấm dứt. Vì vậy, gửi thông báo, yêu cầu tháo dỡ vật cản hoặc thương lượng là những bước có thể thực hiện trước tố tụng. Nếu người vi phạm không hợp tác hoặc tình trạng cần cưỡng chế, chủ thể có thể chuyển sang cơ chế cơ quan có thẩm quyền."
+  },
+  {
+    "ID": 52,
+    "CauHoi": "Muốn yêu cầu chấm dứt hành vi cản trở theo Điều 169, người có quyền phải chứng minh đã phát sinh thiệt hại bằng tiền.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mục đích của Điều 169 là loại bỏ hành vi đang làm khó khăn hoặc ngăn cản việc thực hiện quyền, nên thiệt hại vật chất đã xảy ra không phải điều kiện bắt buộc. Chỉ cần chứng minh quyền hợp pháp, hành vi cản trở trái pháp luật và mối liên hệ với khả năng thực hiện quyền. Nếu hành vi còn gây thiệt hại, người có quyền có thể bổ sung yêu cầu bồi thường theo Điều 170. Không có tổn thất bằng tiền vẫn có thể yêu cầu tháo dỡ, mở lối hoặc dừng can thiệp."
+  },
+  {
+    "ID": 53,
+    "CauHoi": "Hành vi gây bất tiện nhưng được thực hiện trên căn cứ pháp luật hoặc trong phạm vi quyền hợp pháp luôn bị coi là cản trở trái pháp luật theo Điều 169.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 169 chỉ áp dụng đối với hành vi cản trở trái pháp luật. Một biện pháp kê biên hợp pháp, việc sửa chữa theo thỏa thuận hoặc sự hạn chế quyền được luật cho phép có thể gây bất tiện nhưng không đương nhiên là vi phạm. Người yêu cầu phải chỉ ra hành vi không có căn cứ, vượt phạm vi hoặc vi phạm nghĩa vụ. Nếu tranh chấp nằm ở tính hợp pháp của quyết định hành chính hay biện pháp tố tụng, cần sử dụng cơ chế khiếu nại, khởi kiện phù hợp."
+  },
+  {
+    "ID": 54,
+    "CauHoi": "Yêu cầu chấm dứt hành vi cản trở phù hợp nhất khi hành vi vi phạm đang tiếp diễn hoặc có nguy cơ tiếp tục ảnh hưởng việc thực hiện quyền.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hậu quả chính của Điều 169 là buộc người vi phạm dừng hành vi, nên phương thức này có ý nghĩa trực tiếp khi hành vi vẫn đang tồn tại như khóa lối đi, dựng công trình lấn chiếm hoặc ngăn người hưởng dụng tiếp cận tài sản. Nếu hành vi đã kết thúc hoàn toàn, không còn cản trở, yêu cầu “chấm dứt” có thể không còn đối tượng; tuy nhiên, người bị xâm phạm vẫn có thể yêu cầu khôi phục hiện trạng, trả tài sản hoặc bồi thường tùy hậu quả còn lại."
+  },
+  {
+    "ID": 55,
+    "CauHoi": "Chủ sở hữu tài sản có thể là người bị yêu cầu chấm dứt cản trở nếu họ can thiệp trái pháp luật vào quyền hưởng dụng đã được xác lập cho người khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyền hưởng dụng có hiệu lực với cả chủ sở hữu trong phạm vi đã xác lập. Khoản 3 Điều 263 còn cấm chủ sở hữu cản trở hoặc gây khó khăn cho việc thực hiện quyền hưởng dụng. Do đó, nếu chủ sở hữu khóa tài sản, lấy hoa lợi hoặc cho người khác sử dụng xung đột với quyền hưởng dụng, người hưởng dụng có thể yêu cầu họ chấm dứt theo Điều 169. Tư cách chủ sở hữu không tạo miễn trừ đối với hành vi xâm phạm quyền hợp pháp của chủ thể khác."
+  },
+  {
+    "ID": 56,
+    "CauHoi": "Người bị chắn lối vào tài sản phải đợi đến khi bị mất hoàn toàn quyền chiếm hữu mới được yêu cầu chấm dứt hành vi cản trở.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Yêu cầu theo Điều 169 không đòi hỏi người có quyền đã mất sự chiếm hữu. Họ có thể vẫn đang quản lý tài sản nhưng khả năng ra vào, sử dụng hoặc khai thác bị hạn chế bởi vật cản trái pháp luật. Chính việc cản trở đang diễn ra đã là căn cứ yêu cầu chấm dứt. Nếu người vi phạm còn chiếm một phần tài sản hoặc gây thiệt hại, người có quyền có thể kết hợp yêu cầu trả lại phần bị chiếm và bồi thường."
+  },
+  {
+    "ID": 57,
+    "CauHoi": "Khi hành vi cản trở đã kết thúc nhưng công trình vi phạm vẫn còn làm giảm khả năng sử dụng tài sản, người có quyền không còn bất kỳ phương thức bảo vệ nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Dù hành vi xây dựng đã hoàn tất, hậu quả là công trình lấn chiếm hoặc vật cản vẫn tiếp tục tồn tại và ảnh hưởng quyền. Người có quyền có thể yêu cầu tháo dỡ, khôi phục hiện trạng, trả lại phần tài sản bị chiếm hoặc bồi thường theo Điều 164, Điều 169, Điều 170 và quy định liên quan. Cần phân biệt thời điểm hành vi thi công kết thúc với tình trạng cản trở đang tồn tại. Phương thức bảo vệ được lựa chọn theo hậu quả thực tế."
+  },
+  {
+    "ID": 58,
+    "CauHoi": "Một yêu cầu buộc tháo dỡ hàng rào lấn sang đất có thể đồng thời mang nội dung chấm dứt cản trở và khôi phục khả năng sử dụng bình thường của chủ thể có quyền.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hàng rào lấn chiếm vừa chiếm dụng một phần không gian, vừa gây khó khăn cho việc sử dụng đất. Yêu cầu tháo dỡ làm chấm dứt trạng thái cản trở và đưa tài sản về phạm vi sử dụng hợp pháp. Tùy tình tiết, người có quyền có thể kèm yêu cầu trả lại diện tích, phục hồi mốc giới và bồi thường thiệt hại. Việc phân loại yêu cầu không nên máy móc; Tòa án xem nội dung quyền bị xâm phạm và hậu quả cần khắc phục."
+  },
+  {
+    "ID": 59,
+    "CauHoi": "Quyền yêu cầu bồi thường theo Điều 170 có thể được thực hiện độc lập với yêu cầu trả lại tài sản nếu tài sản đã hư hỏng hoặc không còn.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 170 trao cho chủ sở hữu và chủ thể có quyền khác quyền yêu cầu người xâm phạm bồi thường thiệt hại. Nếu tài sản không còn để hoàn trả, yêu cầu bồi thường hoặc hoàn trả giá trị có thể trở thành biện pháp chính. Nếu tài sản được trả lại nhưng bị giảm giá trị, người có quyền vẫn được yêu cầu bù phần tổn thất. Vì vậy, quyền bồi thường không phụ thuộc tuyệt đối vào việc có đồng thời thực hiện thành công kiện đòi tài sản hay không."
+  },
+  {
+    "ID": 60,
+    "CauHoi": "Chỉ chủ sở hữu mới được yêu cầu bồi thường thiệt hại về tài sản; người có quyền hưởng dụng bị mất hoa lợi không có quyền yêu cầu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 170 ghi nhận cả chủ sở hữu và chủ thể có quyền khác đối với tài sản. Người hưởng dụng có quyền sở hữu hoa lợi, lợi tức thu được trong thời hạn hưởng dụng và quyền khai thác công dụng; hành vi làm mất vụ thu hoạch hoặc cản trở khai thác có thể gây thiệt hại trực tiếp cho họ. Do đó, họ được yêu cầu bồi thường phần lợi ích hợp pháp bị mất, trong khi chủ sở hữu có thể yêu cầu phần thiệt hại riêng đối với giá trị tài sản gốc."
+  },
+  {
+    "ID": 61,
+    "CauHoi": "Muốn được bồi thường thiệt hại về tài sản, người yêu cầu về nguyên tắc phải chứng minh có thiệt hại thực tế và mối quan hệ nhân quả với hành vi xâm phạm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 170 xác lập quyền yêu cầu, còn Điều 584 và các quy định về bồi thường xác định căn cứ trách nhiệm. Người yêu cầu phải chứng minh quyền bị xâm phạm, thiệt hại thực tế như tài sản mất, hư hỏng, giảm giá trị hoặc lợi ích gắn với việc sử dụng bị mất, và quan hệ nhân quả với hành vi của người bị yêu cầu. Không thể chỉ dựa vào sự khó chịu hoặc suy đoán không có số liệu để yêu cầu một khoản bồi thường tùy ý."
+  },
+  {
+    "ID": 62,
+    "CauHoi": "Lỗi của người gây thiệt hại là điều kiện bắt buộc tuyệt đối trong mọi trường hợp bồi thường thiệt hại về tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quy định chung về bồi thường có thể xem xét lỗi, nhưng Bộ luật Dân sự và luật khác còn có các trường hợp trách nhiệm phát sinh không phụ thuộc lỗi, chẳng hạn trách nhiệm do nguồn nguy hiểm cao độ trong điều kiện luật định. Tài liệu Vấn đề 10 cũng ghi nhận lỗi không bắt buộc trong mọi trường hợp. Vì vậy, phải xác định đúng căn cứ trách nhiệm cụ thể; không được bác yêu cầu chỉ vì người gây thiệt hại chứng minh mình không cố ý nếu pháp luật đặt trách nhiệm khách quan."
+  },
+  {
+    "ID": 63,
+    "CauHoi": "Người xâm phạm trả lại nguyên vẹn tài sản thì trong mọi trường hợp không còn phải bồi thường bất kỳ thiệt hại nào khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc trả lại tài sản chỉ khôi phục sự chiếm hữu, không tự động bù đắp toàn bộ hậu quả. Trong thời gian bị chiếm giữ, chủ sở hữu có thể mất chi phí tìm kiếm, sửa chữa, thu nhập từ khai thác hoặc tài sản có thể bị hao mòn. Nếu các khoản này là thiệt hại thực tế, hợp lý và có quan hệ nhân quả, người vi phạm vẫn có thể phải bồi thường. Tất nhiên, không được bồi thường trùng lặp phần giá trị đã được khôi phục bằng việc trả tài sản."
+  },
+  {
+    "ID": 64,
+    "CauHoi": "Người bị xâm phạm quyền sở hữu phải chờ kết quả xử lý hành chính hoặc hình sự rồi mới được yêu cầu bồi thường dân sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Yêu cầu dân sự có thể được giải quyết trong một vụ án dân sự hoặc trong quá trình giải quyết vụ án hình sự theo quy định tố tụng, tùy hoàn cảnh. Bộ luật Dân sự không đặt nguyên tắc chung buộc người bị thiệt hại phải chờ xử phạt hành chính hoặc bản án hình sự mới được bảo vệ. Nếu đã có đủ căn cứ về hành vi, thiệt hại và chủ thể chịu trách nhiệm, họ có thể khởi kiện; việc tạm đình chỉ chỉ phát sinh trong trường hợp tố tụng quy định cần chờ kết quả khác."
+  },
+  {
+    "ID": 65,
+    "CauHoi": "Người chiếm hữu tài sản không có căn cứ pháp luật và không ngay tình phải hoàn trả hoa lợi, lợi tức thu được ngay từ thời điểm bắt đầu chiếm hữu không có căn cứ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 581 Bộ luật Dân sự 2015 quy định người chiếm hữu, sử dụng hoặc được lợi không có căn cứ pháp luật và không ngay tình phải hoàn trả hoa lợi, lợi tức thu được từ thời điểm bắt đầu tình trạng không có căn cứ. Vì họ biết hoặc phải biết mình không có quyền nên không được hưởng lợi từ toàn bộ quá trình chiếm giữ. Nghĩa vụ này tồn tại cùng với nghĩa vụ hoàn trả tài sản và bồi thường nếu hành vi còn gây thiệt hại."
+  },
+  {
+    "ID": 66,
+    "CauHoi": "Người chiếm hữu không có căn cứ pháp luật nhưng ngay tình được giữ toàn bộ hoa lợi, lợi tức cho đến ngày thực tế giao trả tài sản, dù trước đó đã biết rõ mình không có quyền.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 581 chỉ cho người ngay tình không phải hoàn trả hoa lợi, lợi tức trong giai đoạn họ chưa biết và không phải biết việc chiếm hữu không có căn cứ. Từ thời điểm biết hoặc phải biết, họ phải hoàn trả hoa lợi, lợi tức thu được, trừ trường hợp xác lập quyền theo Điều 236. Vì vậy, sau khi nhận được chứng cứ rõ ràng hoặc phán quyết về quyền mà vẫn tiếp tục khai thác, họ không được giữ lợi ích phát sinh đến ngày giao tài sản."
+  },
+  {
+    "ID": 67,
+    "CauHoi": "Khi nhận lại tài sản, chủ sở hữu phải thanh toán những chi phí cần thiết mà người chiếm hữu không có căn cứ nhưng ngay tình đã bỏ ra để bảo quản hoặc làm tăng giá trị tài sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 583 Bộ luật Dân sự 2015 bảo vệ người chiếm hữu, sử dụng hoặc được lợi không có căn cứ nhưng ngay tình đối với chi phí cần thiết đã bỏ ra để bảo quản, gìn giữ hoặc làm tăng giá trị tài sản. Chủ sở hữu hoặc người được hoàn trả hưởng lợi từ những chi phí này nên phải thanh toán. Người yêu cầu hoàn chi phải chứng minh khoản chi thực tế, cần thiết, hợp lý và giá trị còn tồn tại; không phải mọi khoản tự ý chi đều được hoàn trả."
+  },
+  {
+    "ID": 68,
+    "CauHoi": "Người chiếm hữu ngay tình tự ý trang trí tài sản theo sở thích cá nhân thì chủ sở hữu luôn phải hoàn trả toàn bộ chi phí trang trí khi nhận lại tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 583 chỉ bắt buộc thanh toán chi phí cần thiết để bảo quản hoặc làm tăng giá trị tài sản. Chi phí xa xỉ, mang tính sở thích, không cần thiết hoặc không tạo giá trị còn lại không đương nhiên được hoàn. Tòa án phải đánh giá tính hợp lý, khả năng tháo dỡ, mức tăng giá trị thực tế và sự thiện chí của các bên. Người chiếm hữu không thể tự quyết định nâng cấp vượt nhu cầu rồi buộc chủ sở hữu thanh toán toàn bộ số tiền đã bỏ ra."
+  },
+  {
+    "ID": 69,
+    "CauHoi": "Người thứ ba đã trả tiền để nhận tài sản từ người chiếm hữu không có căn cứ có thể phải hoàn trả tài sản cho người có quyền nhưng được yêu cầu người đã giao tài sản bồi thường thiệt hại, trừ trường hợp luật bảo vệ người thứ ba.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 582 quy định khi người chiếm hữu, sử dụng không có căn cứ đã giao tài sản cho người thứ ba, người thứ ba phải hoàn trả khi chủ sở hữu hoặc chủ thể có quyền yêu cầu, trừ trường hợp Bộ luật có quy định khác như Điều 133, 167, 168. Nếu người thứ ba đã trả tiền hoặc có đền bù, họ có quyền yêu cầu người chuyển giao trái quyền bồi thường. Cơ chế phân bổ thiệt hại về phía người đã tạo ra giao dịch không có quyền."
+  },
+  {
+    "ID": 70,
+    "CauHoi": "Nếu tài sản phải hoàn trả là vật cùng loại đã bị mất, người có nghĩa vụ có thể phải trả vật cùng loại hoặc đền bù bằng tiền, trừ khi các bên có thỏa thuận khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 580 Bộ luật Dân sự 2015 quy định đối với vật cùng loại bị mất hoặc hư hỏng, người có nghĩa vụ phải trả vật cùng loại hoặc đền bù bằng tiền, trừ trường hợp có thỏa thuận khác. Khác với vật đặc định phải trả đúng vật nếu còn, vật cùng loại có thể thay thế bằng tài sản tương đương về chủng loại, số lượng, chất lượng. Quy tắc bảo đảm người có quyền nhận lại giá trị tài sản dù vật cụ thể ban đầu không còn."
+  }
+]
